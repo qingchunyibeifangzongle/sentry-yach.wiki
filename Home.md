@@ -1,0 +1,1 @@
+Welcome to sentry yach wiki!
